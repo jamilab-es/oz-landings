@@ -1,0 +1,6 @@
+/* Archivos locales que no deben subirse */
+.DS_Store
+Thumbs.db
+.dsh-*
+*.tmp
+*.bak
