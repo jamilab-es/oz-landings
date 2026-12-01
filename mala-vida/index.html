@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120706">
+  <meta name="description" content="Mala Vida · Octubre Canalla en OZ gastroclub. Tres noches de drag queen, tango, cena y copas. Reserva con Menú Canalla o a la carta.">
+  <title>Mala Vida · Octubre Canalla en OZ</title>
+  <link rel="preload" href="assets/paralucent-heavy.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="assets/mala-vida-campaign.png" as="image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23120706'/%3E%3Cpath d='M12 46V18h8l12 17 12-17h8v28h-8V30L32 47 20 30v16z' fill='%23d9ad67'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" aria-label="Navegación principal">
+    <a class="brand" href="#inicio" aria-label="OZ gastroclub, inicio">
+      <img src="assets/oz-horizontal-white.png" alt="OZ gastroclub">
+    </a>
+    <nav aria-label="Contenido">
+      <a href="#noches">Las noches</a>
+      <a href="#menu">Menú Canalla</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-cta" type="button" data-open-reservation>Reservar <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-poster" src="assets/tango-16.jpg" alt="">
+        <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/tango-16.jpg">
+          <source src="assets/hero-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">OZ gastroclub · Octubre Canalla</p>
+        <h1 id="hero-title"><span>Mala</span><span>Vida</span></h1>
+        <p class="hero-claim">Tres noches.<br>Cuando pasen, se acabó.</p>
+        <p class="hero-choice">Puedes disfrutar MALA VIDA con nuestro Menú Canalla o reservar a la carta. Podrás elegir tu opción durante el proceso de reserva.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" type="button" data-open-reservation>Reservar <span aria-hidden="true">→</span></button>
+        </div>
+        <a class="hero-menu-link" href="#menu">Ver Menú Canalla</a>
+      </div>
+      <div class="hero-dates" aria-label="Fechas de Mala Vida">
+        <span>09.10</span><i aria-hidden="true"></i><span>16.10</span><i aria-hidden="true"></i><span>23.10</span>
+      </div>
+      <a class="scroll-cue" href="#noches"><span aria-hidden="true">↓</span> Solo pasa en octubre</a>
+    </section>
+
+    <section class="intro section" aria-labelledby="intro-title">
+      <p class="eyebrow reveal">Tres viernes · una sola tentación</p>
+      <h2 id="intro-title" class="reveal">Hay noches para portarse bien.<br><em>Estas no.</em></h2>
+      <p class="intro-copy reveal">Tacones. Tango. Copas. Cena. Y esa clase de noche que sabes cómo empieza, pero no cómo acaba.</p>
+    </section>
+
+    <section class="nights section" id="noches" aria-labelledby="nights-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Elige tu Mala Vida</p>
+        <h2 id="nights-title">Tres noches con<br>fecha de caducidad.</h2>
+      </div>
+
+      <div class="night-list">
+        <article class="night-card night-card-featured reveal">
+          <div class="night-image">
+            <img src="assets/la-morena-09.jpg" alt="La Morena con vestuario rojo y violeta" loading="lazy" decoding="async">
+            <span class="night-number" aria-hidden="true">01</span>
+          </div>
+          <div class="night-copy">
+            <p class="night-date"><span>Viernes</span> 9 octubre</p>
+            <h3>La Morena<br>Show</h3>
+            <p>Drag Queen · Humor y Glamour</p>
+            <div class="night-actions"><button type="button" data-open-reservation>Reservar <span aria-hidden="true">→</span></button></div>
+          </div>
+        </article>
+
+        <article class="night-card night-card-reverse reveal">
+          <div class="night-image">
+            <img src="assets/tango-16.jpg" alt="Pareja durante un espectáculo de tango en OZ" loading="lazy" decoding="async">
+            <span class="night-number" aria-hidden="true">02</span>
+          </div>
+          <div class="night-copy">
+            <p class="night-date"><span>Viernes</span> 16 octubre</p>
+            <h3>Show de<br>Tango</h3>
+            <p>Fuego · Compás · Piel</p>
+            <div class="night-actions"><button type="button" data-open-reservation>Reservar <span aria-hidden="true">→</span></button></div>
+          </div>
+        </article>
+
+        <article class="night-card reveal">
+          <div class="night-image">
+            <img src="assets/la-morena-23.jpg" alt="La Morena actuando con micrófono" loading="lazy" decoding="async">
+            <span class="night-number" aria-hidden="true">03</span>
+          </div>
+          <div class="night-copy">
+            <p class="night-date"><span>Viernes</span> 23 octubre</p>
+            <h3>La Morena<br>Show</h3>
+            <p>Drag Queen · Humor y Glamour</p>
+            <div class="night-actions"><button type="button" data-open-reservation>Reservar <span aria-hidden="true">→</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="menu-visual reveal">
+        <img src="assets/mala-vida-campaign.png" alt="Cartel de Mala Vida con La Morena y una pareja de tango" loading="lazy" decoding="async">
+      </div>
+      <div class="menu-copy reveal">
+        <p class="eyebrow">Cena incluida</p>
+        <h2 id="menu-title">Menú<br>Canalla</h2>
+        <div class="price"><strong>33,90</strong><span>€<br><small>por persona · IVA incluido</small></span></div>
+        <p>Entrantes al centro a elegir, principal para compartir y dos bebidas por persona.</p>
+        <div class="menu-links">
+          <a class="button button-light" href="assets/menu-mala-vida-2-personas.pdf" download="Mala-Vida-Menu-2-personas.pdf">Descargar menú · 2 personas <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline-light" href="assets/menu-mala-vida-4-personas.pdf" download="Mala-Vida-Menu-4-personas.pdf">Descargar menú · 4 personas <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="booking-split">
+          <button type="button" data-open-reservation><strong>Reservar</strong><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="booking-note">Durante la reserva podrás elegir Menú Canalla o reservar a la carta.</p>
+        <p class="menu-note">Cocina auténtica · 100% elaboración propia</p>
+      </div>
+    </section>
+
+    <section class="manifesto section" aria-labelledby="manifesto-title">
+      <p class="eyebrow reveal">Octubre viene con malas intenciones</p>
+      <h2 id="manifesto-title" class="reveal">Portarse bien todo el mes<br>iba a ser demasiado.</h2>
+      <div class="manifesto-line reveal" aria-hidden="true">
+        <span>Tacones</span><i></i><span>Tango</span><i></i><span>Copas</span>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing-shade" aria-hidden="true"></div>
+      <div class="closing-copy reveal">
+        <p class="eyebrow">Después no digas que no te avisamos</p>
+        <h2 id="closing-title">La Mala Vida<br>tiene fecha de<br><em>caducidad.</em></h2>
+        <p class="closing-choice">Elige cómo quieres cenar.</p>
+        <div class="closing-actions"><button class="button button-primary" type="button" data-open-reservation>Reservar <span aria-hidden="true">→</span></button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#inicio" aria-label="OZ gastroclub, volver al inicio"><img src="assets/oz-horizontal-white.png" alt="OZ gastroclub"></a>
+    <p>Mala Vida · Octubre Canalla · 2026</p>
+    <button class="footer-carta" type="button" data-open-reservation>Reservar <span aria-hidden="true">↗</span></button>
+  </footer>
+
+  <section class="reservation-modal" id="reservation-selector" role="dialog" aria-modal="true" aria-labelledby="reservation-title" hidden>
+    <div class="reservation-backdrop" data-close-reservation></div>
+    <div class="reservation-panel">
+      <button class="reservation-close" type="button" data-close-reservation aria-label="Cerrar selector de fechas">×</button>
+      <p class="eyebrow">Mala Vida · Octubre Canalla</p>
+      <h2 id="reservation-title">ELIGE TU VIERNES</h2>
+      <div class="reservation-dates">
+        <a href="https://www.covermanager.com/reserve/module_restaurant/restaurante-oz-gastro/spanish?start=2026-10-09&amp;end=2026-10-09&amp;only_dinner=1" target="_blank" rel="noopener noreferrer"><span>01</span><strong>9 DE OCTUBRE</strong><b aria-hidden="true">→</b></a>
+        <a href="https://www.covermanager.com/reserve/module_restaurant/restaurante-oz-gastro/spanish?start=2026-10-16&amp;end=2026-10-16&amp;only_dinner=1" target="_blank" rel="noopener noreferrer"><span>02</span><strong>16 DE OCTUBRE</strong><b aria-hidden="true">→</b></a>
+        <a href="https://www.covermanager.com/reserve/module_restaurant/restaurante-oz-gastro/spanish?start=2026-10-23&amp;end=2026-10-23&amp;only_dinner=1" target="_blank" rel="noopener noreferrer"><span>03</span><strong>23 DE OCTUBRE</strong><b aria-hidden="true">→</b></a>
+      </div>
+      <p class="reservation-note">Durante la reserva podrás elegir Menú Canalla o reservar a la carta.</p>
+    </div>
+  </section>
+
+  <a class="whatsapp-cta" href="https://wa.me/34605089464" target="_blank" rel="noopener noreferrer" aria-label="Contactar con OZ por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.09.55 4.13 1.59 5.93L.07 24l6.34-1.66a11.9 11.9 0 0 0 5.64 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.18-1.24-6.17-3.42-8.41ZM12.06 21.75h-.01c-1.75 0-3.47-.47-4.97-1.36l-.36-.21-3.76.99 1-3.67-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.93 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.41-1.49-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.34.44-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.6-.91-2.2-.24-.58-.49-.5-.66-.51l-.56-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.21 3.07c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+  </a>
+</body>
+</html>

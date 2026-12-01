@@ -9,6 +9,7 @@ oz-landings/
 ├── .nojekyll       ← necesario para que Pages sirva los archivos tal cual
 ├── .gitignore
 ├── navidad/        ← landing de Navidad 2026
+├── mala-vida/      ← landing de Mala Vida (Octubre Canalla)
 └── nueva-carpeta/  ← cada landing nueva: una carpeta con su index.html
 ```
 
@@ -39,3 +40,9 @@ Cuando la agencia pueda tocar el DNS: `Settings` → `Pages` → `Custom domain`
 
 Un sitio de Pages = un dominio. Por eso todas las landings van bajo el mismo dominio y
 cada una en su ruta (`/navidad/`), no en subdominios separados.
+
+## noindex temporal
+
+Mientras el sitio viva en `*.github.io` (copia de revisión), cada landing lleva
+`<meta name="robots" content="noindex, nofollow">` para no competir en Google con las webs
+reales. **Al activar el dominio propio, quitar esa línea del `<head>` de cada `index.html`.**
