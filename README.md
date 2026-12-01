@@ -13,6 +13,11 @@ oz-landings/
 └── nueva-carpeta/  ← cada landing nueva: una carpeta con su index.html
 ```
 
+## Guía práctica
+
+Para el día a día (subir una landing nueva, editar precios, errores típicos):
+[PUBLICAR.md](PUBLICAR.md).
+
 ## URLs
 
 | Ahora (GitHub Pages) | Cuando el dominio apunte aquí |
